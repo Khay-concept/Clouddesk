@@ -1,9 +1,12 @@
-
-pipeline {
+    pipeline {
     agent any
 
+    tools {
+        nodejs 'NodeJS'
+    }
+
     environment {
-        APP_HOST = 'YOUR-CLOUDDESK-EC2-PUBLIC-IP'
+        APP_HOST = '34.202.166.110'
         APP_USER = 'ubuntu'
         APP_DIR = '/var/www/clouddesk'
     }
